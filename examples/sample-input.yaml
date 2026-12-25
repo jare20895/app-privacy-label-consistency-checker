@@ -1,0 +1,43 @@
+# Synthetic example. One file with three sections: labels, sdks, data_map.
+labels:
+  ios:
+    declared:
+      - category: Email Address
+        tracking: false
+        purposes: [app_functionality]
+      - category: Product Interaction
+        tracking: true
+        purposes: [analytics]
+      - category: Precise Location
+        tracking: false
+        purposes: [app_functionality]
+  android:
+    declared:
+      - category: Email address
+        tracking: false
+        purposes: [app_functionality]
+      - category: Device or other IDs
+        tracking: false
+        purposes: [analytics]
+      - category: App activity
+        tracking: false
+        purposes: [analytics]
+sdks:
+  - name: analytics-kit
+    collects: [device_id, usage_data]
+    purposes: [analytics]
+    tracking: true
+  - name: login-kit
+    collects: [email_address]
+    purposes: [app_functionality]
+    tracking: false
+    platforms: [ios, android]
+  - name: android-ads-kit
+    collects: [device_id]
+    purposes: [advertising]
+    tracking: true
+    platforms: [android]
+data_map:
+  - type: email_address
+    purposes: [app_functionality]
+    tracking: false

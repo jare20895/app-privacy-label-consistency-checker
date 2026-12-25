@@ -1,0 +1,17 @@
+# Edge cases: a platform with no declarations, a type declared with no source, and purposes with no source.
+labels:
+  ios:
+    declared: []
+  android:
+    declared:
+      - category: Contacts
+        tracking: false
+        purposes: [app_functionality, marketing]
+      - category: Name
+        tracking: false
+        purposes: [marketing]
+sdks:
+  - name: contacts-sync-kit
+    collects: [contacts]
+    purposes: [app_functionality]
+    tracking: false

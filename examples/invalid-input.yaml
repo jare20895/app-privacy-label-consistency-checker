@@ -1,0 +1,7 @@
+# Invalid: an SDK collects a type that is not in the shared vocabulary.
+labels:
+  ios:
+    declared: []
+sdks:
+  - name: mystery-kit
+    collects: [fingerprint]

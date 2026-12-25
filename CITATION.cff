@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: app-privacy-label-consistency-checker
+abstract: "Cross-check app store privacy label answers against an SDK inventory and the data map."
+authors:
+  - name: "Justin Are"
+license: MIT
+repository-code: https://github.com/jare20895/app-privacy-label-consistency-checker
